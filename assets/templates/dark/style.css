@@ -1,0 +1,27 @@
+/*
+Dark Template Style File
+Note: All styles are included in the HTML file above.
+This file is kept for consistency with other templates.
+*/
+
+/* You can add additional styles here if needed */
+/* Example: Print styles for dark template */
+
+@media print {
+    .dark-template * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    
+    .dark-template {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .dark-template .btn,
+    .dark-template .menu-toggle,
+    .dark-template .social-links,
+    .dark-template .contact-form {
+        display: none !important;
+    }
+}

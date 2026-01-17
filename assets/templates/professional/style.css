@@ -1,0 +1,71 @@
+/* 
+This file is intentionally left empty because all styles are included
+in the template.html file within the <style> tag.
+
+For consistency, you can use this file for template-specific overrides
+or additional styles if needed.
+*/
+
+/* Professional Template Additional Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt !important;
+        line-height: 1.5 !important;
+    }
+    
+    a {
+        text-decoration: none !important;
+        color: black !important;
+    }
+    
+    .page-break {
+        page-break-before: always;
+    }
+}
+
+/* Accessibility Improvements */
+.keyboard-navigation :focus {
+    outline: 3px solid var(--primary-color) !important;
+    outline-offset: 2px !important;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #0000ff;
+        --text-color: #000000;
+        --bg-color: #ffffff;
+    }
+    
+    .skill-tag,
+    .project-tech span {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Dark mode support (if template supports dark mode) */
+@media (prefers-color-scheme: dark) {
+    .professional-template {
+        --bg-color: #1a1a1a;
+        --text-color: #ffffff;
+        --text-light: #cccccc;
+        --bg-light: #2a2a2a;
+        --border-color: #444444;
+    }
+}
